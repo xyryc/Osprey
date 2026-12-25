@@ -7,7 +7,7 @@ const name = process.env.NEXT_PUBLIC_BRAND_NAME ?? "Osprey";
 export const site = {
   name,
   wordmark: process.env.NEXT_PUBLIC_BRAND_WORDMARK ?? name.toUpperCase(),
-  company: "Rune Software",
+  company: `${name} Inc.`,
   appHost: `app.${name.toLowerCase()}.io`,
   tagline: "Sales intelligence for teams that would rather sell than search.",
 } as const;

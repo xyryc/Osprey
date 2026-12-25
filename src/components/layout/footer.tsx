@@ -74,7 +74,7 @@ export function Footer() {
             </div>
           </div>
           <div className="relative hairline flex items-center justify-between pt-5 pb-9 after:border-0 after:border-t">
-            <p className="type-body-s text-ink-faint">© 2026 {site.company}. All rights reserved.</p>
+            <p className="type-body-s text-ink-faint">© 2026 {site.company} All rights reserved.</p>
             <button
               type="button"
               onClick={() => scrollToY(0, 1.6)}
